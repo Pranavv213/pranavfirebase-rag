@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pranavfirebase-rag"
+version = "0.1.4"
+description = "A Firebase Firestore RAG system that bridges natural language prompts with structured database queries. It converts user input into intelligent retrieval operations, allowing developers to interact with Firestore using plain English instead of writing queries manually."
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+firebase-rag = "my_library.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

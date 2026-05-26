@@ -1,0 +1,2 @@
+[console_scripts]
+firebase-rag = my_library.cli:main
